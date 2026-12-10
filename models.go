@@ -59,10 +59,7 @@ func toOvhRecord(record libdns.Record) (ovhRecord, error) {
 		rr.Data = encodeTXT(rr.Data)
 	}
 
-	ttl := int64(rr.TTL.Seconds())
-	if ttl < 60 {
-		ttl = 60
-	}
+	ttl := max(int64(rr.TTL.Seconds()), 60)
 
 	return ovhRecord{
 		FieldType: rr.Type,

@@ -1,10 +1,10 @@
 module github.com/libdns/ovh
 
-go 1.18
+go 1.23
 
 require (
-	github.com/libdns/libdns v1.1.0
-	github.com/ovh/go-ovh v1.7.0
+	github.com/libdns/libdns v1.1.1
+	github.com/ovh/go-ovh v1.10.0
 )
 
 require (

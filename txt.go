@@ -37,10 +37,7 @@ func encodeTXT(text string) string {
 		sb.WriteString(sep)
 		sep = " "
 
-		n := txtMaxChunk
-		if n > len(text) {
-			n = len(text)
-		}
+		n := min(txtMaxChunk, len(text))
 		chunk := text[:n]
 		text = text[n:]
 
